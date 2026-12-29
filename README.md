@@ -39,8 +39,8 @@ You can also switch between Dara UI based themes and the default is `nightfall`.
 ## Running it locally
 
 ```bash
-git clone https://github.com/idarigan/dara-portfolio.git
-cd dara-portfolio
+git clone https://github.com/idarigan/idarigan-portfolio.git
+cd idarigan-portfolio
 npm install
 npm run dev
 ```
